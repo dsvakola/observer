@@ -1,6 +1,8 @@
 <p align="center"><img src="assets/observer-icon.png" width="96" alt="Observer icon"></p>
 
 <h1 align="center">Observer</h1>
+
+<p align="center"><a href="https://apps.microsoft.com/detail/9nb0c23c6sbk"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get Observer Faculty from Microsoft"/></a> <a href="https://apps.microsoft.com/detail/9nnj78gzvpbx"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get Observer Student from Microsoft"/></a></p>
 <p align="center"><b>Classroom monitoring and testing for computer labs</b><br>
 Windows 10 and 11 (64-bit) · Available on the Microsoft Store</p>
 
