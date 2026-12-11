@@ -50,9 +50,9 @@ The yearly subscription is bought inside Observer Faculty with the **Subscribe**
 **Watching and control**
 - Live pictures of every student screen, in a grid or in your own seating plan.
 - A big, sharp live view of any student, with very low delay (hardware H.264 video from Windows' own encoder).
-- Take control of a student PC's mouse and keyboard.
+- Take control of a student PC's mouse and keyboard (Observer tells you when a Windows administrator window blocks it).
 - Show the teacher's screen to the whole class.
-- Search students by name or PC.
+- Search students by name or PC, and click a student's name strip to select it.
 
 **Classroom tools**
 - Lock and unlock screens, send messages.
@@ -66,11 +66,13 @@ The yearly subscription is bought inside Observer Faculty with the **Subscribe**
 - Switch shut-down PCs back on (Wake-on-LAN). A switched-off PC stays in the list as a grey tile.
 
 **Tests and question banks**
-- Question banks for any subject, with chapters and Easy / Difficult / Hard levels.
+- Question banks for any subject, with topics and Easy / Difficult / Hard levels.
 - Eight kinds of questions, including multiple choice with more than one answer, numbers and pictures.
 - Import questions from Excel or CSV.
+- Make a test paper straight from a question bank: tick the questions (or pick a number at random), 1 mark each or your own marks, and start the test at once.
 - Start a test on chosen students, stop, resume, give extra time, then mark it and send results.
 - Records of every student's marks.
+- Back up all test data to a folder of your choice (now or daily), and restore it with a preview.
 
 **Easy to use**
 - Menu bar with keyboard shortcuts in every window.
